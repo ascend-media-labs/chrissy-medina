@@ -22,9 +22,9 @@ export const SpeakingSection: React.FC<SpeakingSectionProps> = ({
       {/* Top Speaking Intro Block (Shown on both Home and Speaking) */}
       <div className="py-6 sm:py-8">
         <div className="w-full px-3 sm:px-5 lg:px-8">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-10 items-center">
+          <div className="flex flex-col lg:flex-row gap-6 lg:gap-10 items-center justify-between">
             {/* Left Column: Speaking Copy */}
-            <div className="lg:col-span-6 text-left">
+            <div className="flex-1 w-full text-left">
               <p className="text-[11px] font-semibold tracking-[0.16em] uppercase text-[#B88A32] mb-2.5 lg:whitespace-nowrap">
                 {SPEAKING_CONTENT.kicker}
               </p>
@@ -40,14 +40,14 @@ export const SpeakingSection: React.FC<SpeakingSectionProps> = ({
                 </span>
               </h2>
 
-              <p className="text-[15px] sm:text-[16.5px] leading-[1.65] text-[#233837] max-w-xl">
+              <p className="text-[15px] sm:text-[16.5px] leading-[1.65] text-[#233837] max-w-4xl">
                 {SPEAKING_CONTENT.description}
               </p>
             </div>
 
-            {/* Right Column: Stage Portrait */}
-            <div className="lg:col-span-6 flex justify-center lg:justify-end">
-              <div className="w-full overflow-hidden rounded-xl border border-[#B88A32]/45 bg-[#042c2a] h-[250px] sm:h-[290px] lg:h-[310px] shadow-[0_14px_34px_-12px_rgba(6,76,73,0.2)]">
+            {/* Right Column: Stage Portrait (Original 4:5 Ratio, Compact Height) */}
+            <div className="shrink-0 flex justify-center lg:justify-end">
+              <div className="h-[260px] sm:h-[290px] lg:h-[315px] aspect-[4/5] overflow-hidden rounded-xl border border-[#B88A32]/45 bg-[#042c2a] shadow-[0_14px_34px_-12px_rgba(6,76,73,0.2)]">
                 {!imgError ? (
                   <img
                     src={SPEAKING_CONTENT.stageImage}

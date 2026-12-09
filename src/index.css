@@ -28,6 +28,15 @@
     text-wrap: balance;
   }
 
+  p {
+    text-align: justify;
+    text-justify: inter-word;
+  }
+
+  .text-center p {
+    text-align: center;
+  }
+
   button:not(:disabled),
   a[href] {
     cursor: pointer;

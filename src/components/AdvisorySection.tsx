@@ -226,7 +226,7 @@ export const AdvisorySection: React.FC = () => {
                         {isOpen && (
                           <div
                             id={`advisory-faq-panel-${idx}`}
-                            className="pb-4 pr-8 text-[13.5px] sm:text-[14px] leading-[1.6] text-[#233837]"
+                            className="pb-4 pr-8 text-[13.5px] sm:text-[14px] leading-[1.6] text-[#233837] text-justify"
                           >
                             {item.answer}
                           </div>
