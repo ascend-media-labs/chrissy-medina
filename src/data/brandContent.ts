@@ -75,7 +75,7 @@ export const ABOUT_CONTENT = {
   portraitAlt:
     'Portrait of Chrissy Medina, GTM and Revenue Advisor, in a crimson floral gown',
   story: {
-    image: '/assets/images/chrissy_story_portrait_v2.jpg',
+    image: '/assets/images/chrissy_story_portrait_v3.jpg',
     imageAlt: 'Studio portrait of Chrissy Medina, Revenue Operator and Go-To-Market Strategist',
     kicker: 'My Story',
     headlineLead: 'Growth gets easier when strategy, people and execution',

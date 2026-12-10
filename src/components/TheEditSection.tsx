@@ -106,7 +106,7 @@ export const TheEditSection: React.FC<TheEditSectionProps> = ({
       className="bg-[#FAF9F6] border-b border-[#064C49]/10"
     >
       {/* Top Newsletter Hero Block (Shown on both Home and The Edit) */}
-      <div className="py-6 sm:py-8">
+      <div className="py-3 sm:py-4">
         <div className="w-full px-3 sm:px-5 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
             {/* Left Column: The Edit Editorial Overview */}
@@ -304,7 +304,7 @@ export const TheEditSection: React.FC<TheEditSectionProps> = ({
         <div
           id="the-edit-archive"
           ref={archiveRef}
-          className="border-t border-[#064C49]/12 bg-white py-9 sm:py-11 scroll-mt-24"
+          className="border-t border-[#064C49]/12 bg-white py-4 sm:py-5 scroll-mt-24"
         >
           <div className="w-full px-3 sm:px-5 lg:px-8">
             {/* Archive Header + Search Input */}

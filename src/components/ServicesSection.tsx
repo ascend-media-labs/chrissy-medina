@@ -9,7 +9,7 @@ export const ServicesSection: React.FC = () => {
     <section
       id="services"
       aria-labelledby="services-heading"
-      className="bg-[#FAF9F6] py-6 sm:py-8 border-b border-[#064C49]/10"
+      className="bg-[#FAF9F6] py-3 sm:py-4 border-b border-[#064C49]/10"
     >
       <div className="w-full px-3 sm:px-5 lg:px-8">
         <div className="mb-5 text-left">

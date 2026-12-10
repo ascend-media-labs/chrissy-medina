@@ -8,7 +8,7 @@ export const AdvisorySection: React.FC = () => {
     <section
       id="advisory"
       aria-labelledby="advisory-heading"
-      className="bg-[#FAF9F6] py-6 sm:py-7 border-b border-[#064C49]/10"
+      className="bg-[#FAF9F6] py-3 sm:py-4 border-b border-[#064C49]/10"
     >
       <div className="w-full px-3 sm:px-5 lg:px-8">
         {/* Left-Aligned Advisory Header + Intro Copy */}
@@ -104,7 +104,7 @@ export const AdvisorySection: React.FC = () => {
         </div>
 
         {/* What We Work Toward (Full-Width Header + Balanced Multi-Column Grid) */}
-        <div className="py-6 sm:py-7">
+        <div className="py-3 sm:py-4">
           <div className="mb-4 text-left">
             <h3
               className="font-serif font-medium text-[#064C49] tracking-[-0.015em] leading-[1.15]"
@@ -134,7 +134,7 @@ export const AdvisorySection: React.FC = () => {
       </div>
 
       {/* How We Start 3-Step Band (Full-Bleed Edge-to-Edge) */}
-      <div className="w-full border-y border-[#064C49]/12 bg-[#F2ECE1]/75 py-6 sm:py-7">
+      <div className="w-full border-y border-[#064C49]/12 bg-[#F2ECE1]/75 py-3 sm:py-4">
         <div className="w-full px-3 sm:px-5 lg:px-8">
           <h3
             className="font-serif font-medium text-[#064C49] tracking-[-0.015em] leading-[1.15] mb-5 lg:whitespace-nowrap"

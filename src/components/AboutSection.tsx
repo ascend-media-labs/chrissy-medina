@@ -28,7 +28,7 @@ export const AboutSection: React.FC<AboutSectionProps> = ({
       className="bg-white border-b border-[#064C49]/10"
     >
       {/* Top Hero Banner (Design 02 — Deep Emerald Teal & Gold Card Separated from Hero) */}
-      <div className="bg-white py-6 sm:py-8 lg:py-9">
+      <div className="bg-white py-2 sm:py-2.5">
         <div className="w-full px-3 sm:px-5 lg:px-8">
           <div
             className="relative w-full overflow-hidden rounded-2xl border border-[#C99C3F]/45 ring-1 ring-inset ring-[#F4D484]/15 shadow-[0_22px_50px_-16px_rgba(3,36,34,0.45)] lg:min-h-[370px] xl:min-h-[395px] flex flex-col justify-center"
@@ -307,7 +307,7 @@ export const AboutSection: React.FC<AboutSectionProps> = ({
       {/* My Story & Community Blocks (Displayed ONLY on the standalone About Us page) */}
       {showStory && (
         <>
-          <div className="border-t border-[#064C49]/12 bg-[#F4EFE6]/75 py-8 sm:py-10">
+          <div className="border-t border-[#064C49]/12 bg-[#F4EFE6]/75 py-3 sm:py-4">
             <div className="w-full px-3 sm:px-5 lg:px-8">
               <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
                 {/* Left Column: Studio Headshot */}
@@ -372,7 +372,7 @@ export const AboutSection: React.FC<AboutSectionProps> = ({
           </div>
 
           {/* Community — AI Women Leaders */}
-          <div className="border-t border-[#064C49]/12 bg-white py-8 sm:py-10">
+          <div className="border-t border-[#064C49]/12 bg-white py-3 sm:py-4">
             <div className="w-full px-3 sm:px-5 lg:px-8">
               <div
                 className="relative w-full overflow-hidden rounded-2xl border border-[#B88A32]/40 shadow-[0_18px_42px_-16px_rgba(3,36,34,0.34)] p-5 sm:p-7 lg:p-8"

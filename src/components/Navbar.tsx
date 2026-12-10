@@ -38,7 +38,7 @@ export const Navbar: React.FC<NavbarProps> = ({ activeSection, onNavigate }) => 
   };
 
   return (
-    <header className="fixed top-0 left-0 right-0 z-40 w-full pointer-events-none bg-transparent pt-2 sm:pt-2.5 px-3 sm:px-5 lg:px-8 xl:px-10 transition-all duration-200">
+    <header className="fixed top-0 left-0 right-0 z-40 w-full pointer-events-none bg-transparent pt-2 sm:pt-2.5 px-3 sm:px-5 lg:px-8 transition-all duration-200">
       <div
         className={`pointer-events-auto relative w-full flex h-[54px] sm:h-[58px] lg:h-[62px] items-center justify-between overflow-hidden rounded-[14px] border border-[#E5D7BF] transition-shadow duration-200 ${
           scrolled

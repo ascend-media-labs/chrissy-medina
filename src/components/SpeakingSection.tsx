@@ -20,7 +20,7 @@ export const SpeakingSection: React.FC<SpeakingSectionProps> = ({
       className="bg-white border-b border-[#064C49]/10"
     >
       {/* Top Speaking Intro Block (Shown on both Home and Speaking) */}
-      <div className="py-6 sm:py-8">
+      <div className="py-3 sm:py-4">
         <div className="w-full px-3 sm:px-5 lg:px-8">
           <div className="flex flex-col lg:flex-row gap-6 lg:gap-10 items-center justify-between">
             {/* Left Column: Speaking Copy */}
@@ -73,7 +73,7 @@ export const SpeakingSection: React.FC<SpeakingSectionProps> = ({
       {/* Proposed Topics, Formats & Selected Moments (Displayed ONLY on the standalone Speaking page) */}
       {showDetails && (
         <>
-          <div className="border-t border-[#064C49]/12 bg-[#F4EFE6]/75 py-6 sm:py-8">
+          <div className="border-t border-[#064C49]/12 bg-[#F4EFE6]/75 py-3 sm:py-4">
             <div className="w-full px-3 sm:px-5 lg:px-8">
               {/* Proposed Topics Header */}
               <div className="mb-7 sm:mb-8 text-left">
@@ -132,7 +132,7 @@ export const SpeakingSection: React.FC<SpeakingSectionProps> = ({
           </div>
 
           {/* Selected Moments Gallery */}
-          <div className="border-t border-[#064C49]/12 bg-white py-9 sm:py-11">
+          <div className="border-t border-[#064C49]/12 bg-white py-4 sm:py-5">
             <div className="w-full px-3 sm:px-5 lg:px-8">
               <div className="mb-7 sm:mb-8 text-left">
                 <h3

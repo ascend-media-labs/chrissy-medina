@@ -113,7 +113,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({
     <section
       id="contact"
       aria-labelledby="contact-heading"
-      className="bg-[#FAF9F6] py-6 sm:py-7"
+      className="bg-[#FAF9F6] py-3 sm:py-4"
     >
       <div className="w-full px-3 sm:px-5 lg:px-8">
         {/* Left-Aligned Single-Line Section Header */}

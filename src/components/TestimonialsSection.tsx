@@ -14,7 +14,7 @@ export const TestimonialsSection: React.FC = () => {
     <section
       id="testimonials"
       aria-labelledby="testimonials-heading"
-      className="bg-white py-6 sm:py-7 border-b border-[#064C49]/10"
+      className="bg-white py-3 sm:py-4 border-b border-[#064C49]/10"
     >
       <div className="w-full px-3 sm:px-5 lg:px-8">
         <div className="mb-4 text-left">
