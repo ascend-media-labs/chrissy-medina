@@ -31,7 +31,7 @@ export const ServicesSection: React.FC = () => {
             return (
               <article
                 key={item.title}
-                className="group flex flex-col overflow-hidden rounded-none rounded-tr-[32px] border border-[#B88A32]/75 bg-gradient-to-b from-[#064C49] via-[#053D3A] to-[#032624] shadow-[0_10px_28px_-10px_rgba(3,36,34,0.34),inset_0_1px_0_rgba(205,166,89,0.22)] transition-all duration-300 hover:-translate-y-0.5 hover:border-[#CDA659] hover:shadow-[0_16px_34px_-10px_rgba(3,36,34,0.45),inset_0_1px_0_rgba(205,166,89,0.35)]"
+                className="group flex flex-col overflow-hidden rounded-none rounded-tr-[32px] border border-[#B88A32]/75 bg-gradient-to-b from-[#064C49] via-[#053D3A] to-[#032624] shadow-[0_10px_28px_-10px_rgba(3,36,34,0.34),inset_0_1px_0_rgba(205,166,89,0.22)] transition-all duration-300 hover:border-[#CDA659] hover:shadow-[0_18px_38px_-10px_rgba(3,36,34,0.5),inset_0_1px_0_rgba(205,166,89,0.38)]"
               >
                 {/* Card Editorial Image */}
                 <div className="relative h-[230px] sm:h-[260px] lg:h-[275px] w-full overflow-hidden border-b border-[#B88A32]/50 bg-[#032422]">

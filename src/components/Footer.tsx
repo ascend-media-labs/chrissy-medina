@@ -215,7 +215,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
                 href="#contact"
                 onClick={(e) => handleLinkClick(e, 'contact')}
                 aria-label="LinkedIn"
-                className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-[#0A66C2] text-white shadow-[0_4px_14px_rgba(10,102,194,0.45)] transition-all duration-200 hover:-translate-y-0.5 hover:brightness-110 hover:shadow-[0_6px_18px_rgba(10,102,194,0.65)]"
+                className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-[#0A66C2] text-white shadow-[0_4px_14px_rgba(10,102,194,0.45)] transition-all duration-200 hover:scale-105 hover:brightness-110 hover:shadow-[0_6px_18px_rgba(10,102,194,0.65)]"
               >
                 <svg className="h-4 w-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
                   <path d="M6.94 8.5H3.56V19.5H6.94V8.5ZM5.25 3.5C4.14 3.5 3.25 4.39 3.25 5.5C3.25 6.6 4.14 7.5 5.25 7.5C6.35 7.5 7.25 6.6 7.25 5.5C7.25 4.39 6.35 3.5 5.25 3.5ZM20.44 13.02C20.44 9.88 18.76 8.22 16.16 8.22C14.37 8.22 13.48 9.2 13.02 9.93V8.5H9.65C9.7 9.45 9.65 19.5 9.65 19.5H13.02V13.36C13.02 13.02 13.05 12.69 13.15 12.45C13.42 11.78 14.03 11.09 15.07 11.09C16.41 11.09 17.06 12.11 17.06 13.6V19.5H20.44V13.02Z" />
@@ -227,7 +227,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
                 href="#speaking"
                 onClick={(e) => handleLinkClick(e, 'speaking')}
                 aria-label="YouTube & Talks"
-                className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-[#FF0000] text-white shadow-[0_4px_14px_rgba(255,0,0,0.45)] transition-all duration-200 hover:-translate-y-0.5 hover:brightness-110 hover:shadow-[0_6px_18px_rgba(255,0,0,0.65)]"
+                className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-[#FF0000] text-white shadow-[0_4px_14px_rgba(255,0,0,0.45)] transition-all duration-200 hover:scale-105 hover:brightness-110 hover:shadow-[0_6px_18px_rgba(255,0,0,0.65)]"
               >
                 <svg className="h-[18px] w-[18px] fill-current" viewBox="0 0 24 24" aria-hidden="true">
                   <path d="M21.58 7.19C21.35 6.33 20.67 5.65 19.81 5.42C18.25 5 12 5 12 5C12 5 5.75 5 4.19 5.42C3.33 5.65 2.65 6.33 2.42 7.19C2 8.75 2 12 2 12C2 12 2 15.25 2.42 16.81C2.65 17.67 3.33 18.35 4.19 18.58C5.75 19 12 19 12 19C12 19 18.25 19 19.81 18.58C20.67 18.35 21.35 17.67 21.58 16.81C22 15.25 22 12 22 12C22 12 22 8.75 21.58 7.19ZM10 15V9L15.2 12L10 15Z" />
@@ -239,7 +239,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
                 href="#the-edit"
                 onClick={(e) => handleLinkClick(e, 'the-edit')}
                 aria-label="Spotify & The Edit"
-                className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-[#1DB954] text-white shadow-[0_4px_14px_rgba(29,185,84,0.45)] transition-all duration-200 hover:-translate-y-0.5 hover:brightness-110 hover:shadow-[0_6px_18px_rgba(29,185,84,0.65)]"
+                className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-[#1DB954] text-white shadow-[0_4px_14px_rgba(29,185,84,0.45)] transition-all duration-200 hover:scale-105 hover:brightness-110 hover:shadow-[0_6px_18px_rgba(29,185,84,0.65)]"
               >
                 <svg className="h-[18px] w-[18px] fill-current" viewBox="0 0 24 24" aria-hidden="true">
                   <path d="M17.9 10.9C14.7 9 9.35 8.8 6.3 9.75C5.8 9.9 5.3 9.6 5.15 9.15C5 8.65 5.3 8.15 5.75 8C9.3 6.95 15.15 7.15 18.85 9.35C19.3 9.6 19.45 10.2 19.2 10.65C18.95 11.05 18.35 11.2 17.9 10.9ZM17.8 13.7C17.55 14.05 17.1 14.2 16.75 13.95C14.05 12.3 9.95 11.8 6.8 12.8C6.4 12.9 5.95 12.7 5.85 12.3C5.75 11.9 5.95 11.45 6.35 11.35C10 10.25 14.5 10.8 17.6 12.7C17.9 12.85 18.05 13.35 17.8 13.7ZM16.6 16.45C16.4 16.75 16.05 16.85 15.75 16.65C13.4 15.2 10.45 14.9 6.95 15.7C6.6 15.8 6.3 15.55 6.2 15.25C6.1 14.9 6.35 14.6 6.65 14.5C10.45 13.65 13.75 14 16.35 15.6C16.7 15.75 16.75 16.15 16.6 16.45Z" />
@@ -250,7 +250,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
               <a
                 href={`mailto:${CONTACT_DETAILS.emailPlaceholder}`}
                 aria-label="Email Chrissy Medina"
-                className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-[#EA4335] text-white shadow-[0_4px_14px_rgba(234,67,53,0.45)] transition-all duration-200 hover:-translate-y-0.5 hover:brightness-110 hover:shadow-[0_6px_18px_rgba(234,67,53,0.65)]"
+                className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-[#EA4335] text-white shadow-[0_4px_14px_rgba(234,67,53,0.45)] transition-all duration-200 hover:scale-105 hover:brightness-110 hover:shadow-[0_6px_18px_rgba(234,67,53,0.65)]"
               >
                 <svg className="h-4 w-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
                   <path d="M20 4H4C2.9 4 2.01 4.9 2.01 6L2 18C2 19.1 2.9 20 4 20H20C21.1 20 22 19.1 22 18V6C22 4.9 21.1 4 20 4ZM20 8L12 13L4 8V6L12 11L20 6V8Z" />

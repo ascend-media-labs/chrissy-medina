@@ -353,7 +353,7 @@ export const TheEditSection: React.FC<TheEditSectionProps> = ({
                       key={issue.id}
                       type="button"
                       onClick={() => setSelectedIssue(issue)}
-                      className="group flex flex-col text-left overflow-hidden rounded-xl border border-[#B88A32]/35 bg-[#FAF9F6] transition-all duration-200 hover:border-[#064C49]/55 hover:-translate-y-0.5 shadow-[0_10px_26px_-14px_rgba(6,76,73,0.16)]"
+                      className="group flex flex-col text-left overflow-hidden rounded-xl border border-[#B88A32]/35 bg-[#FAF9F6] transition-all duration-200 hover:border-[#064C49]/55 hover:shadow-[0_14px_32px_-12px_rgba(6,76,73,0.24)] shadow-[0_10px_26px_-14px_rgba(6,76,73,0.16)]"
                     >
                       <div className="w-full aspect-[16/9] overflow-hidden bg-white border-b border-[#064C49]/10">
                         <img
