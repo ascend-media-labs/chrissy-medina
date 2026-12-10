@@ -76,7 +76,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
         }}
       >
         <img
-          src="/assets/aistudio/footer_leaves.jpg"
+          src="/assets/images/footer_leaves.jpg"
           alt=""
           className="h-full w-full object-cover object-left-bottom"
         />
@@ -94,7 +94,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
         }}
       >
         <img
-          src="/assets/aistudio/footer_lamp.jpg"
+          src="/assets/images/footer_lamp.jpg"
           alt=""
           className={`h-full w-full object-cover object-right-bottom transition-all duration-700 ease-out ${isLampLit
             ? 'opacity-95 brightness-[1.08] saturate-[1.08]'

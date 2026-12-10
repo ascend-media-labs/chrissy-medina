@@ -25,7 +25,7 @@ export interface TestimonialPlaceholder {
   contextLabel: string;
 }
 
-export const LOGO_ASSET_PATH = '/assets/aistudio/logo_transparent.png';
+export const LOGO_ASSET_PATH = '/assets/images/logo_transparent.png';
 
 export const NAVIGATION_ITEMS = [
   { id: 'home', label: 'Home', href: '#home' },
@@ -71,11 +71,11 @@ export const ABOUT_CONTENT = {
   primaryCta: 'Work with me',
   secondaryCta: 'Speaking',
   portraitImage: '/src/assets/images/about_chrissy_portrait_1796793769000.jpg',
-  bannerPortraitImage: '/assets/aistudio/about_chrissy_cutout_v3.png',
+  bannerPortraitImage: '/assets/images/about_chrissy_cutout_v3.png',
   portraitAlt:
     'Portrait of Chrissy Medina, GTM and Revenue Advisor, in a crimson floral gown',
   story: {
-    image: '/assets/aistudio/chrissy_story_portrait_v2.jpg',
+    image: '/assets/images/chrissy_story_portrait_v2.jpg',
     imageAlt: 'Studio portrait of Chrissy Medina, Revenue Operator and Go-To-Market Strategist',
     kicker: 'My Story',
     headlineLead: 'Growth gets easier when strategy, people and execution',
@@ -93,7 +93,7 @@ export const ABOUT_CONTENT = {
     ],
   },
   community: {
-    image: '/assets/aistudio/image_0c2fc28f.png',
+    image: '/assets/images/image_0c2fc28f.png',
     imageAlt:
       'Chrissy Medina speaking at an AI Women Leaders community gathering in front of an engaged audience',
     kicker: 'Community',
@@ -389,7 +389,7 @@ export const SPEAKING_CONTENT = {
   headlineAccent: 'what’s next at work',
   description:
     'I speak and moderate conversations for leaders who want practical, grounded takes, not hype. My lens comes from years in revenue leadership across technology services and consulting, and from community work with women in tech and AI.',
-  stageImage: '/assets/aistudio/speaking_chrissy_stage.jpg',
+  stageImage: '/assets/images/speaking_chrissy_stage.jpg',
   stageImageAlt:
     'Chrissy Medina speaking into a Women in Tech microphone during an executive panel conversation',
   proposedTopics: {
@@ -424,11 +424,11 @@ export const SPEAKING_CONTENT = {
   selectedMoments: {
     title: 'Selected moments',
     subtitle: 'A few snapshots from recent sessions and panels.',
-    sessionImage: '/assets/aistudio/image_0c2fc28f.png',
+    sessionImage: '/assets/images/image_0c2fc28f.png',
     sessionAlt:
       'Chrissy Medina leading an interactive AI Women Leaders community workshop session',
     sessionCaption: 'AI Women Leaders session',
-    panelImage: '/assets/aistudio/speaking_panel_moment.jpg',
+    panelImage: '/assets/images/speaking_panel_moment.jpg',
     panelAlt:
       'Chrissy Medina speaking as a panelist on stage during a leadership fireside chat',
     panelCaption: 'Panel discussion',
@@ -446,7 +446,7 @@ export const THE_EDIT_CONTENT = {
   contactPrompt: 'Questions about The Edit? Email',
   contactEmail: 'theedit@chrissymedina.com',
   card: {
-    avatarImage: '/assets/aistudio/chrissy_story_portrait.jpg',
+    avatarImage: '/assets/images/chrissy_story_portrait.jpg',
     avatarAlt: 'Chrissy Medina portrait for The Edit newsletter',
     title: 'The Edit by Chris Medina',
     subtitle: 'The Edit by Chris Medina: AI + Work + What’s Next. Stay Ahead.',
@@ -468,84 +468,84 @@ export const THE_EDIT_CONTENT = {
         id: 'everyone-wants-better-judgment',
         date: 'October 9, 2026',
         title: "Everyone Wants Better Judgment. Who's Actually Building It?",
-        image: '/assets/aistudio/image_9d0956d0.png',
+        image: '/assets/images/image_9d0956d0.png',
         alt: 'The Edit newsletter cover — Everyone Wants Better Judgment. Whos Actually Building It?',
       },
       {
         id: 'roads-to-the-next-job',
         date: 'October 2, 2026',
         title: 'The Roads to the Next Job',
-        image: '/assets/aistudio/image_8ab10181.png',
+        image: '/assets/images/image_8ab10181.png',
         alt: 'The Edit newsletter cover — The Roads to the Next Job',
       },
       {
         id: 'signed-isnt-sold',
         date: 'September 25, 2026',
         title: "Signed Isn't Sold",
-        image: '/assets/aistudio/image_e5f39d1d.png',
+        image: '/assets/images/image_e5f39d1d.png',
         alt: 'The Edit newsletter cover — Signed Isnt Sold',
       },
       {
         id: 'hiring-isnt-broken',
         date: 'September 18, 2026',
         title: "Hiring Isn't Broken. The Front Door Is.",
-        image: '/assets/aistudio/image_e7790c03.png',
+        image: '/assets/images/image_e7790c03.png',
         alt: 'The Edit newsletter cover — Hiring Isnt Broken. The Front Door Is.',
       },
       {
         id: 'more-code-more-software',
         date: 'September 11, 2026',
         title: '180% More Code. 30% More Software.',
-        image: '/assets/aistudio/image_ceb571e5.png',
+        image: '/assets/images/image_ceb571e5.png',
         alt: 'The Edit newsletter cover — 180% More Code. 30% More Software.',
       },
       {
         id: 'rebuild-the-ladder',
         date: 'September 4, 2026',
         title: 'If We Automate the Bottom Rung, We Have to Rebuild the Ladder',
-        image: '/assets/aistudio/image_9cf7f5a4.png',
+        image: '/assets/images/image_9cf7f5a4.png',
         alt: 'The Edit newsletter cover — If We Automate the Bottom Rung, We Have to Rebuild the Ladder',
       },
       {
         id: 'selective-hiring-not-a-freeze',
         date: 'August 21, 2025',
         title: '📉 Selective-Hiring, Not a Freeze',
-        image: '/assets/aistudio/edit_selective_hiring.jpg',
+        image: '/assets/images/edit_selective_hiring.jpg',
         alt: 'The Edit newsletter cover — Selective-Hiring, Not a Freeze',
       },
       {
         id: 'rto-vs-offshore-vs-ai-agents',
         date: 'July 16, 2025',
         title: 'RTO vs. Offshore vs. AI Agents',
-        image: '/assets/aistudio/edit_rto_offshore_ai.jpg',
+        image: '/assets/images/edit_rto_offshore_ai.jpg',
         alt: 'The Edit newsletter cover — RTO vs. Offshore vs. AI Agents',
       },
       {
         id: 'reputation-over-resume',
         date: 'June 24, 2025',
         title: 'Reputation > Résumé',
-        image: '/assets/aistudio/edit_reputation_resume.jpg',
+        image: '/assets/images/edit_reputation_resume.jpg',
         alt: 'The Edit newsletter cover — Reputation > Résumé',
       },
       {
         id: 'great-skills-mismatch',
         date: 'June 11, 2025',
         title: 'The Great Skills Mismatch And What GenAI Is Really Doing to Career Paths',
-        image: '/assets/aistudio/edit_skills_mismatch.png',
+        image: '/assets/images/edit_skills_mismatch.png',
         alt: 'The Edit newsletter cover — The Great Skills Mismatch And What GenAI Is Really Doing to Career Paths',
       },
       {
         id: 'rise-of-ai-native-roles',
         date: 'May 27, 2025',
         title: 'The Rise of AI-Native Roles',
-        image: '/assets/aistudio/edit_ai_native_roles.jpg',
+        image: '/assets/images/edit_ai_native_roles.jpg',
         alt: 'The Edit newsletter cover — The Rise of AI-Native Roles',
       },
       {
         id: 'im-back-new-rules',
         date: 'May 14, 2025',
         title: "I'm Back, But It's Not the Same: Work, AI, and the New Rules of Staying Relevant",
-        image: '/assets/aistudio/edit_im_back_new_rules.png',
+        image: '/assets/images/edit_im_back_new_rules.png',
         alt: "The Edit newsletter cover — I'm Back, But It's Not the Same: Work, AI, and the New Rules of Staying Relevant",
       },
     ],
